@@ -1,5 +1,5 @@
-Curl Commande: $ curl -X GET https://api.github.com/repos/belaid05/mcino-Introduction-to-Git-and-GitHub
-Terminal Output :  
+$ curl -X GET https://api.github.com/repos/belaid05/mcino-Introduction-to-Git-and-GitHub
+
 {
   "id": 1347794987,
   "node_id": "R_kgDOUFW4Kw",
